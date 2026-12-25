@@ -33,8 +33,6 @@ impl Portal for IrohListener {
                 continue;
             }
 
-            // we assume that each peer will only make one connection, this is limiting
-            // and deserves remedy
             let Ok((send, mut recv)) = conn.accept_bi().await else {
                 continue;
             };
